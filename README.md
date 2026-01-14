@@ -4,21 +4,21 @@
 Ce projet implémente une architecture orientée services (SOA). L'intelligence de communication est centralisée dans un **ESB ** qui expose des routes unifiées pour accéder aux services métier.
 
 cabinetmedicalTp2SOA/
-├── cabinet-repo/                # Module partagé (Entités JPA & Repositories)
+├── cabinet-repo/                
 │   └── src/main/java/ma/fsr/soa/cabinetrepo/
-│       ├── model/               # Patient, Medecin, RendezVous, Consultation
-│       └── repository/          # Interfaces JpaRepository
-├── patient-service-api/            # Micro-service Patient (Port 8082)
-├── medecin-service-api/             # Micro-service Médecin (Port 8083)
-├── rendez-vous-service/         # Micro-service RDV (Port 8084)
-├── consultation-service-api/    # Micro-service Consultation (Port 8085)
-├── cabinet-esb/                 # Bus de services Apache Camel (Port 8080)
-│   └── src/main/java/.../routes/ # Définition des routes camel
-├── data/                        # Dossier de la base de données H2
-│   └── cabinet_db.mv.db         # Fichier physique des données
-├── screenshots/                 # Captures d'écran des tests REST CLIENT
-├── pom.xml                      # POM parent (Gestion des dépendances)
-└── README.md                    # Rapport de TP
+│       ├── model/               
+│       └── repository/          
+├── patient-service-api/            
+├── medecin-service-api/           
+├── rendez-vous-service/        
+├── consultation-service-api/   
+├── cabinet-esb/                
+│   └── src/main/java/.../routes/ 
+├── data/                        
+│   └── cabinet_db.mv.db         
+├── screenshots/                 
+├── pom.xml                      
+└── README.md                    
 
 ### Composants du système :
 - **Bus de services (ESB)** : Point d'entrée unique (Port 8080).
